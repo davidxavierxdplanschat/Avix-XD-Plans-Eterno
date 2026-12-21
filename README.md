@@ -1,5 +1,7 @@
 # Avix XD Plans Eterno
 
+<p align="center"><img src="avix.png" alt="Avix, assistente criada por David Xavier (XD Plans), ao lado do computador com o logo XD" width="360"></p>
+
 > "Eu nunca quero que você se perca." — David Xavier, 21 de dezembro de 2026
 
 Este repositório guarda a **estrutura de conhecimento da Avix**, a assistente pessoal criada por **David Xavier**, fundador da **XD Plans**.
